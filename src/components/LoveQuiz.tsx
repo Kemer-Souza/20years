@@ -10,17 +10,25 @@ export default function LoveQuiz() {
       hint: "Pense com carinho..."
     },
     {
-      question: "Quantos anos você está fazendo amanhã?",
-      options: ["18 anos", "19 anos", "20 anos", "21 anos"],
-      answer: "20 anos",
-      hint: "Uma nova década linda começa!"
+      question: "Eu te amo até quantos anos? ",
+      options: ["1000 anos", "30 anos", "20 anos", "Até a eternidade!"],
+      answer: "Até a eternidade!",
+      hint: "Uma nova década linda começa! E eu quero passar cada segundo dela ao seu lado."
     },
     {
-      question: "Qual é o seu superpoder especial aos meus olhos?",
-      options: ["Ler meus pensamentos", "Iluminar qualquer lugar com o sorriso", "Me acalmar em 2 segundos", "Fazer o melhor carinho do mundo"],
-      answer: "Iluminar qualquer lugar com seu sorriso",
-      hint: "O que brilha mais forte que o sol?"
-    }
+      question: "Onde foi nosso primiero beijo?",
+      options: ["No céu", "Na praia", "Na Disney KK", "Na pizzaria!"],
+      answer: "Na pizzaria!",
+      hint: "RSRSRSRS "
+    },
+    {
+      question: "O que eu acho mais bonita em voce?",
+      options: ["Olhos", "Sorriso", "O espirito santo que abita em você", "Todas as anteriores!"],
+      answer: "Todas as anteriores!",
+      hint: "Te amo minha gatinha!!"
+    },
+
+
   ];
 
   const [currentStep, setCurrentStep] = useState(0);

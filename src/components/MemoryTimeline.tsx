@@ -13,25 +13,33 @@ export default function MemoryTimeline() {
   const [memories, setMemories] = useState<Memory[]>([
     {
       id: 1,
-      title: "O Primeiro Olhar",
-      date: "02/11/2022",
-      description: "Aquele momento mágico em que nossos olhos se cruzaram pela primeira vez e o mundo inteiro pareceu parar ao nosso redor.",
-      category: "Encontro"
+      title: "O primiero Oi",
+      date: "1 de Maio de 2023",
+      description: "Onde tudo começou e deu inicio a nossa historia! Procurou xuxinha e econtrou o amor da sua vida KKKK",
+      category: "Início"
     },
     {
       id: 2,
-      title: "O Sim Mais Lindo",
-      date: "14/02/2023",
-      description: "Quando dissemos sim um ao outro. Um dos dias mais emocionantes da minha vida, com o coração batendo a mil por hora.",
+      title: "O pedido de namoro",
+      date: "2 de agosto de 2023",
+      description: "Quando você disse simm pra mim. E meu coração quase parou de ansiedade KKK.",
       category: "Namoro"
     },
     {
       id: 3,
-      title: "Primeiro Aniversário Juntos",
-      date: "08/04/2025",
-      description: "Sua última comemoração antes desta grande marca dos 20 anos. Estávamos tão felizes e cheios de sonhos.",
-      category: "Comemoração"
-    }
+      title: "Pedido de Casamento",
+      date: "17 de Maio de 2024",
+      description: "Aquele momento mágico em que a melhor arte estava diante dos meus olhos (você).",
+      category: "Pedido"
+    },
+ 
+     {
+      id: 4,
+      title: "O 2° Sim Mais Lindo",
+      date: "15 de fevereiro de 2025",
+      description: "Quando dissemos sim um ao outro. Um dos dias mais emocionantes da minha vida, aqui meu coração bateu a mil por hora e foi choro que não acaba mais (era só a chuva ok).",
+      category: "Casamento"
+    },
   ]);
 
   const [title, setTitle] = useState('');
@@ -67,7 +75,7 @@ export default function MemoryTimeline() {
     <div className="py-12 px-4 max-w-5xl mx-auto">
       <div className="text-center mb-12">
         <h2 className="font-dancing text-4xl md:text-5xl text-purple-200 mb-3">Nossa Linha do Tempo</h2>
-        <p className="text-purple-300 font-sans-jakarta text-sm">Cada capítulo da nossa história escrito com amor e carinho.</p>
+        <p className="text-purple-300 font-sans-jakarta text-sm">Algumas datas importantes para mim.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
