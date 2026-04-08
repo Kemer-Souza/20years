@@ -40,7 +40,12 @@ export default function LoveLetter() {
               <Mail className="w-8 h-8" />
             </div>
             <p className="font-playfair text-2xl text-purple-100 font-medium mb-2">Você recebeu uma carta</p>
-            <p className="font-sans-jakarta text-xs text-purple-300">De: Seu Amor • Para: Minha Esposa</p>
+            <div className='flex-col'>
+            <p className="font-sans-jakarta text-xs text-purple-300">De: Seu Marido
+            </p>
+            <p className="font-sans-jakarta text-xs text-purple-300">Para: Minha Esposinha</p>
+              
+            </div>
             <span className="mt-8 text-xs bg-purple-500/20 px-4 py-2 rounded-full border border-purple-400/20 text-purple-300 font-medium group-hover:bg-purple-500/40">Clique para Abrir</span>
           </div>
         </div>
