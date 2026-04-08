@@ -148,7 +148,7 @@ export default function App() {
 
           <div className="mt-6 flex justify-center gap-1.5 text-purple-400/70 text-xs">
             <Star className="w-3.5 h-3.5 fill-purple-400" />
-            <span>Exclusivo para a esposa mais amada do mundo</span>
+            <span>Exclusivo para a esposa mais amada do mundo (Elisama)</span>
           </div>
         </div>
       </div>
@@ -235,18 +235,18 @@ export default function App() {
         <div className="relative z-10 max-w-4xl mx-auto">
           <span className="inline-flex items-center gap-1 bg-purple-500/20 border border-purple-400/30 text-purple-300 px-4 py-1.5 rounded-full text-sm font-medium mb-6 animate-fade-in">
             <Sparkles className="w-4 h-4 text-purple-400" />
-            <span>Hoje Você completa 20 anos! </span> 
+            <span>Hoje você completa 20 anos! </span> 
            
           </span>
 
           <h1 className="font-dancing text-5xl md:text-8xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-200 via-fuchsia-300 to-purple-100 drop-shadow-lg mb-6 leading-tight">
-            Para a Mulher da Minha Vida
+            Feito Para a Mulher da Minha Vida!
           </h1>
 
           <p className="font-playfair text-lg md:text-2xl text-purple-200/90 font-light max-w-2xl mx-auto italic mb-12 leading-relaxed">
             "De todas as realidades e de todos os sonhos, o meu preferido é estar ao seu lado."
           </p>
-           <span>Obs: Fiz com carinho pra você, sei que não é muito mas é o que sei fazer de melhor KKKK Te amo </span>
+           <span>Obs: Fiz com carinho pra você, sei que não é muito, mas é o que sei fazer de melhor KKKK Te amo </span>
           <div className="animate-bounce mt-12 flex flex-col items-center gap-2 text-purple-400">
             <span className="text-xs uppercase tracking-widest font-semibold font-sans-jakarta">Role para baixo</span>
             <ChevronDown className="w-5 h-5" />

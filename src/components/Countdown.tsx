@@ -105,19 +105,15 @@ export default function Countdown() {
       </div>
 
       <h3 className="font-playfair text-3xl md:text-4xl text-white font-medium mb-4">
-        {isBirthdayView ? 'Hoje é o Seu Grande Dia' : 'Contagem Regressiva para os seus 20 Anos'}
+        {isBirthdayView ? 'Hoje o dia será mais lindo pois minha gatinha completa mais um ano de vida!' : 'Contagem Regressiva para os seus 20 Anos'}
       </h3>
-      <p className="text-purple-200/80 text-sm max-w-md mx-auto mb-8 font-sans-jakarta">
-        {isBirthdayView
-          ? 'Hoje o dia será mais lindo pois minha gatinha completa mais um ano de vida!!'
-          : 'Cada segundo ao seu lado é um presente. E o presente mais precioso que tenho é você!'}
-      </p>
+    
 
       {isBirthdayView ? (
         <div className="py-8 animate-birthday-celebration">
           <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-300/30 bg-fuchsia-400/15 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-fuchsia-100 mb-6 shadow-lg shadow-fuchsia-500/20">
             <PartyPopper className="w-4 h-4 text-yellow-200" />
-            <span>O aniversário chegou</span>
+            <span>O seu aniversário chegou</span>
             <Sparkles className="w-4 h-4 text-yellow-200 animate-pulse" />
           </div>
           <h1 className="font-dancing text-5xl md:text-7xl text-purple-200 font-bold mb-4 drop-shadow-glow animate-birthday-title">
@@ -178,9 +174,7 @@ export default function Countdown() {
       <div className="mt-10 pt-6 border-t border-purple-500/10 flex justify-center items-center gap-4 text-purple-300">
         <Heart className="w-5 h-5 fill-purple-400 text-purple-400 animate-heartbeat" />
         <span className="text-sm font-sans-jakarta italic">
-          {isBirthdayView
-            ? '"Hoje o mundo ficou ainda mais bonito porque é o seu aniversário."'
-            : '"Completando 20 anos com o brilho de mil estrelas."'}
+          "Completando 20 anos com o brilho de mil estrelas"
         </span>
         <Sparkles className="w-5 h-5 text-yellow-300 animate-pulse" />
       </div>

@@ -17,8 +17,8 @@ export default function LoveQuiz() {
     },
     {
       question: "Onde foi nosso primiero beijo?",
-      options: ["No céu", "Na praia", "Na Disney KK", "Na pizzaria!"],
-      answer: "Na pizzaria!",
+      options: ["Na Torre Eiffel", "No Monte Everest", "Na Disney", "Na pizzaria"],
+      answer: "Na pizzaria",
       hint: "RSRSRSRS "
     },
     {
@@ -66,7 +66,7 @@ export default function LoveQuiz() {
 
   return (
     <div className="py-12 px-4 max-w-xl mx-auto text-center">
-      <h2 className="font-dancing text-4xl md:text-5xl text-purple-200 mb-6">Nosso Quiz do Amor (Se errar vai dar BO em)</h2>
+      <h2 className="font-dancing text-4xl md:text-5xl text-purple-200 mb-6">Nosso Quiz do Amor</h2>
 
       {!quizFinished ? (
         <div className="bg-purple-900/40 backdrop-blur-md border border-purple-400/30 rounded-3xl p-6 md:p-8 shadow-2xl">

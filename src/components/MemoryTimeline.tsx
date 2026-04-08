@@ -15,7 +15,7 @@ export default function MemoryTimeline() {
       id: 1,
       title: "O primiero Oi",
       date: "1 de Maio de 2023",
-      description: "Onde tudo começou e deu inicio a nossa historia! Procurou xuxinha e econtrou o amor da sua vida KKKK",
+      description: "Onde tudo começou e deu início a nossa historia! Procurou uma xuxinha e econtrou o amor da sua vida KKKK",
       category: "Início"
     },
     {
@@ -75,7 +75,7 @@ export default function MemoryTimeline() {
     <div className="py-12 px-4 max-w-5xl mx-auto">
       <div className="text-center mb-12">
         <h2 className="font-dancing text-4xl md:text-5xl text-purple-200 mb-3">Nossa Linha do Tempo</h2>
-        <p className="text-purple-300 font-sans-jakarta text-sm">Algumas datas importantes para mim.</p>
+        <p className="text-purple-300 font-sans-jakarta text-sm"></p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">

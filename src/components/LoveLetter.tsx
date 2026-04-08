@@ -6,13 +6,16 @@ export default function LoveLetter() {
   const [revealedParagraphs, setRevealedParagraphs] = useState<number[]>([]);
 
   const paragraphs = [
-    "Hoje é um dos dias mais lindos do ano, pois marca a sua chegada ao mundo. Completar 20 anos é um passo maravilhoso, o início de uma década cheia de novos sonhos, maturidade e infinitas possibilidades.",
-    "Olhar para você e ver a mulher incrível que está se tornando me enche de um orgulho que mal cabe no peito. Você é forte, generosa, inteligente e dona de uma luz que contagia qualquer ambiente por onde passa.",
-    "Agradeço a cada segundo por ter você ao meu lado para compartilhar risadas, superar desafios e sonhar com o nosso futuro. O meu amor por você cresce a cada amanhecer.",
-    "Que Deus abenções cada dia que você passa. Que ele continue a guiá-la com sabedoria e a abençoar seus caminhos. ",
-    "Você merece muito mais do que eu poderia te dar, não vou conseguir te presentear como gostaria e nem te dar a melhor festa como deveria.",
-    "Mas seus proximos aniversarios serão bem melhores, eu prometo. Quando isso tudo passar vamos comemorar do jeito que você merece, com muita alegria, amor e diversão. E eu estarei lá, segurando a sua mão e sorrindo ao seu lado, porque o que mais quero é te ver feliz minha gata!",
-    "Que seu dia seja maravilho igual você é pra mim! Estarei sempre aqui para segurar a sua mão, aplaudir as suas vitórias e conquistas e te amar com toda a força do meu coração. Feliz aniversário minha neném eu te amo, daqui até a eternidade! 💜"
+    "Hoje é um dos dias mais lindos do ano, pois marca a chegada da mulher mais linda desse mundo.",
+    "Olhar para você e ver a mulher incrível que está se tornando me enche de um orgulho que mal cabe no peito. Você é forte, generosa, inteligente e dona de uma luz que contagia qualquer ambiente por onde passa. Principalmente o meu!",
+    "Agradeço a Deus por cada segundo ao seu lado, para compartilhar risadas, superar desafios e sonhar com o nosso futuro juntos. O meu amor por você cresce a cada amanhecer.",
+    "Que Deus continue guiando a sua vida meu bem, e te cubrindo com benção inimagináveis!",
+    "Que ele te de muita sabedoria, paz e prosperidade! ",
+    "E também te de MUITA paciência comigo KKK.",
+    "Você merece muito mais do que eu poderia te dar, não vou conseguir te presentear como gostaria, e nem te dar a melhor festa como deveria...",
+    "Mas seus proximos aniversarios serão bem melhores, eu prometo. Quando isso tudo passar vamos comemorar do jeito que você merece. Eu te amo no agora e no futuro, que com certeza eu estarei lá, segurando a sua mão e sorrindo ao seu lado, porque o que mais quero é te ver feliz minha gata!",
+    "Que seu dia seja maravilho igual você é pra mim! Estarei sempre aqui para segurar a sua mão, aplaudir as suas vitórias e conquistas (minha futura pscicóloga), e te amar com toda a força do meu coração. Feliz aniversário minha neném eu te amo, daqui até a eternidade! 💜"
+ 
   ];
 
   const revealNext = (index: number) => {

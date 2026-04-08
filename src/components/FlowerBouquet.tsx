@@ -19,7 +19,7 @@ const flowerTypes: FlowerType[] = [
   { name: 'Rosas Roxas', emoji: '🌹', desc: 'Paixão intensa e admiração profunda', meaning: 'um amor que continua florescendo em nós' },
   { name: 'Lavanda', emoji: '🌿', desc: 'Calma, carinho e leveza', meaning: 'paz para os dias e aconchego para o meu coração' },
   { name: 'Orquídeas', emoji: '🌸', desc: 'Elegância rara e delicadeza', meaning: 'a beleza inconparável' },
-  { name: 'Violetas', emoji: '🌺', desc: 'Fidelidade e afeto sincero', meaning: 'companheirismo doce em cada etapa da nossa história' },
+  { name: 'Violetas', emoji: '🌺', desc: 'Fidelidade e afeto sincero', meaning: 'o companheirismo doce em cada etapa da nossa história' },
   { name: 'Lírios Roxos', emoji: '🪻', desc: 'Encanto, prosperidade e admiração', meaning: 'o desejo de um novo ciclo lindo e iluminado' },
 ];
 
@@ -104,7 +104,7 @@ export default function FlowerBouquet() {
         <div className="px-6 text-center text-purple-100/70">
           <Heart className="w-10 h-10 mx-auto mb-3 text-purple-200/80" />
           <p className="font-playfair text-lg mb-2">Seu arranjo vai nascer aqui</p>
-          <p className="text-sm leading-relaxed text-purple-200/70">Escolha as flores e o laço para ver uma prévia romântica do buquê tomando forma.</p>
+          <p className="text-sm leading-relaxed text-purple-200/70">Escolha suas flores.</p>
         </div>
       )}
     </div>
